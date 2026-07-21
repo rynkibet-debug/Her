@@ -1,0 +1,1172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>For You ❤️</title>
+
+    <!-- ==========================================================
+                        GOOGLE FONTS
+    =========================================================== -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=Great+Vibes&display=swap"
+          rel="stylesheet">
+
+    <!-- ==========================================================
+                            CSS
+         Keep this order throughout the project.
+    =========================================================== -->
+
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/hero.css">
+    <link rel="stylesheet" href="css/journey.css">
+    <link rel="stylesheet" href="css/letter.css">
+    <link rel="stylesheet" href="css/constellation.css">
+    <link rel="stylesheet" href="css/proposal.css">
+    <link rel="stylesheet" href="css/celebration.css">
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="css/future.css">
+
+</head>
+
+<body>
+
+<!-- ==========================================================
+                        STAR CANVAS
+     JS creates every star inside this canvas.
+=========================================================== -->
+
+<canvas id="starfield"></canvas>
+
+<!-- ==========================================================
+                    MUSIC (Hidden Initially)
+=========================================================== -->
+
+<audio
+    id="bgMusic"
+    src="audio/song.mp3"
+    preload="auto"
+    loop>
+</audio>
+
+<!-- ==========================================================
+                    MUSIC PROMPT
+=========================================================== -->
+
+<div id="musicPrompt"
+     class="music-prompt">
+
+    <div class="music-card">
+
+        <p>
+
+            I made this with a little music in mind...
+
+        </p>
+
+        <div class="music-buttons">
+
+            <button id="playMusic"
+                    class="glass-btn">
+
+                Play Music
+
+            </button>
+
+            <button id="skipMusic"
+                    class="glass-btn ghost">
+
+                Continue Without
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ==========================================================
+                    SECRET MOON
+=========================================================== -->
+
+<button
+    id="moonButton"
+    class="moon-button"
+    aria-label="Hidden Message">
+
+    ☾
+
+</button>
+
+<div id="moonMessage"
+     class="moon-message">
+
+    You found one of my little secrets.
+
+</div>
+
+<!-- ==========================================================
+                    CHAPTER NAVIGATION
+=========================================================== -->
+
+<nav class="chapter-nav">
+
+    <ul>
+
+        <li><a href="#hero"></a></li>
+
+        <li><a href="#journey"></a></li>
+
+        <li><a href="#letter"></a></li>
+
+        <li><a href="#why"></a></li>
+
+        <li><a href="#question"></a></li>
+
+        <li><a href="#celebration"></a></li>
+
+        <li><a href="#home"></a></li>
+
+        <li><a href="#future"></a></li>
+
+    </ul>
+
+</nav>
+
+<!-- ==========================================================
+                    MAIN CONTENT
+=========================================================== -->
+
+<main>
+
+<!-- ==========================================================
+                    CHAPTER I
+                    THE BEGINNING
+=========================================================== -->
+
+<section
+    id="hero"
+    class="chapter">
+
+    <!-- DEV:
+         Hero is intentionally minimal.
+         Let spacing create emotion.
+    -->
+
+    <div class="hero-content">
+
+        <span class="chapter-number reveal">
+
+            Chapter I
+
+        </span>
+
+        <h1 class="hero-title reveal">
+
+            Hey...
+
+        </h1>
+
+        <p class="hero-line reveal">
+
+            Come here for a second.
+
+        </p>
+
+        <p class="hero-line reveal">
+
+            I made something.
+
+        </p>
+
+        <p class="hero-line reveal">
+
+            Just for you.
+
+        </p>
+
+        <button
+            id="beginButton"
+            class="glass-btn reveal">
+
+            Begin
+
+        </button>
+
+    </div>
+
+    <div class="scroll-indicator">
+
+        <span></span>
+
+    </div>
+
+</section>
+
+<!-- ==========================================================
+                    CHAPTER II
+                    THE JOURNEY
+=========================================================== -->
+
+<section
+    id="journey"
+    class="chapter">
+
+    <span class="chapter-number reveal">
+
+        Chapter II
+
+    </span>
+
+    <h2 class="section-title reveal">
+
+        The Journey
+
+    </h2>
+
+    <p class="section-intro reveal">
+
+        Every story has little moments.
+
+        These are some of mine.
+
+    </p>
+
+    <!-- DEV:
+         Replace image sources later.
+         Keep images around the same aspect ratio.
+    -->
+
+    <div class="memory-book">
+
+        <!-- ===================== MEMORY 1 ===================== -->
+
+        <article class="memory reveal">
+
+            <div class="polaroid">
+
+                <img
+                    src="images/memories/img1.jpg"
+                    alt="Memory 1">
+
+                <span>
+
+                    January 2025
+
+                </span>
+
+            </div>
+
+            <div class="memory-text">
+
+                <h3>
+
+                    The First Smile
+
+                </h3>
+
+                <p>
+
+                    Replace with your own memory.
+
+                </p>
+
+            </div>
+
+        </article>
+
+        <!-- ===================== MEMORY 2 ===================== -->
+
+        <article class="memory reveal">
+
+            <div class="polaroid">
+
+                <img
+                    src="images/memories/img2.jpg"
+                    alt="Memory 2">
+
+                <span>
+
+                    February 2025
+
+                </span>
+
+            </div>
+
+            <div class="memory-text">
+
+                <h3>
+
+                    That Conversation
+
+                </h3>
+
+                <p>
+
+                    Replace with your own memory.
+
+                </p>
+
+            </div>
+
+        </article>
+
+        <!-- ===================== MEMORY 3 ===================== -->
+
+        <article class="memory reveal">
+
+            <div class="polaroid">
+
+                <img
+                    src="images/memories/img3.jpg"
+                    alt="Memory 3">
+
+                <span>
+
+                    March 2025
+
+                </span>
+
+            </div>
+
+            <div class="memory-text">
+
+                <h3>
+
+                    Coffee Date
+
+                </h3>
+
+                <p>
+
+                    Replace with your own memory.
+
+                </p>
+
+            </div>
+
+        </article>
+
+        <!-- DEV:
+             Continue with img4.jpg
+             img5.jpg
+             ...
+             img9.jpg
+
+             Same structure.
+        -->
+
+    </div>
+
+</section>
+
+<!-- ==========================================================
+                    CHAPTER III
+                    A LETTER TO YOU
+=========================================================== -->
+
+<section
+    id="letter"
+    class="chapter">
+
+    <span class="chapter-number reveal">
+
+        Chapter III
+
+    </span>
+
+    <h2 class="section-title reveal">
+
+        A Letter To You
+
+    </h2>
+
+    <p class="section-intro reveal">
+
+        There are some things I wanted to say...
+        properly.
+
+    </p>
+
+    <div class="letter-wrapper">
+
+        <!-- ==================================================
+                        LEFT SIDE
+             DEV NOTE:
+             Replace with one of your favourite photos of her.
+             Portrait works best.
+        =================================================== -->
+
+        <div class="letter-image reveal">
+
+            <img
+                src="images/memories/img10.jpg"
+                alt="Portrait">
+
+        </div>
+
+        <!-- ==================================================
+                        RIGHT SIDE
+        =================================================== -->
+
+        <article class="letter-paper reveal">
+
+            <span class="letter-opening">
+
+                Dear You,
+
+            </span>
+
+            <p>
+
+                Replace this paragraph with your own words.
+
+                Keep it honest.
+
+                Keep it simple.
+
+            </p>
+
+            <p>
+
+                Don't try to sound poetic.
+
+                Sound like yourself.
+
+            </p>
+
+            <p>
+
+                Write the things she deserves to hear.
+
+            </p>
+
+            <p>
+
+                Tell her how she makes ordinary days
+                feel different.
+
+            </p>
+
+            <p>
+
+                Tell her what she means to you.
+
+            </p>
+
+            <p>
+
+                Finish the letter naturally.
+
+            </p>
+
+            <span class="letter-sign">
+
+                — Yours.
+
+            </span>
+
+        </article>
+
+    </div>
+
+</section>
+
+<!-- ==========================================================
+                    CHAPTER IV
+              A CONSTELLATION OF REASONS
+=========================================================== -->
+
+<section
+    id="why"
+    class="chapter">
+
+    <span class="chapter-number reveal">
+
+        Chapter IV
+
+    </span>
+
+    <h2 class="section-title reveal">
+
+        Why You?
+
+    </h2>
+
+    <p class="section-intro reveal">
+
+        Touch the stars.
+
+    </p>
+
+    <!-- ==================================================
+                    CONSTELLATION
+         DEV:
+         JS positions every star.
+         Each star contains one reason.
+    =================================================== -->
+
+    <div
+        id="constellation"
+        class="constellation">
+
+        <button
+            class="reason-star"
+            data-reason="Reason One">
+
+            ✦
+
+        </button>
+
+        <button
+            class="reason-star"
+            data-reason="Reason Two">
+
+            ✦
+
+        </button>
+
+        <button
+            class="reason-star"
+            data-reason="Reason Three">
+
+            ✦
+
+        </button>
+
+        <button
+            class="reason-star"
+            data-reason="Reason Four">
+
+            ✦
+
+        </button>
+
+        <button
+            class="reason-star"
+            data-reason="Reason Five">
+
+            ✦
+
+        </button>
+
+        <button
+            class="reason-star"
+            data-reason="Reason Six">
+
+            ✦
+
+        </button>
+
+        <button
+            class="reason-star"
+            data-reason="Reason Seven">
+
+            ✦
+
+        </button>
+
+        <button
+            class="reason-star"
+            data-reason="Reason Eight">
+
+            ✦
+
+        </button>
+
+        <button
+            class="reason-star"
+            data-reason="Reason Nine">
+
+            ✦
+
+        </button>
+
+        <button
+            class="reason-star"
+            data-reason="Reason Ten">
+
+            ✦
+
+        </button>
+
+    </div>
+
+    <!-- DEV:
+         JS changes this text whenever
+         a star is pressed.
+    -->
+
+    <div
+        id="reasonPopup"
+        class="reason-popup">
+
+        Touch a star.
+
+    </div>
+
+</section>
+
+<!-- ==========================================================
+                    CHAPTER V
+                    THE QUESTION
+=========================================================== -->
+
+<section
+    id="question"
+    class="chapter">
+
+    <span class="chapter-number reveal">
+
+        Chapter V
+
+    </span>
+
+    <h2 class="section-title reveal">
+
+        One Last Thing...
+
+    </h2>
+
+    <div class="question-wrapper">
+
+        <p class="question-line reveal">
+
+            I kept wondering...
+
+        </p>
+
+        <p class="question-line reveal">
+
+            How do I tell you...
+
+        </p>
+
+        <p class="question-line reveal">
+
+            That every day,
+
+            somehow,
+
+            became better because you were in it?
+
+        </p>
+
+        <div class="heart reveal">
+
+            ❤
+
+        </div>
+
+        <h1 class="main-question reveal">
+
+            Will you
+
+            be my
+
+            girlfriend?
+
+        </h1>
+
+        <p class="question-sub reveal">
+
+            Officially.
+
+        </p>
+
+        <!-- ==============================================
+                    BUTTONS
+             DEV:
+             JS handles these.
+        =============================================== -->
+
+        <div class="question-buttons reveal">
+
+            <button
+                id="yesBtn"
+                class="glass-btn">
+
+                Yes ❤️
+
+            </button>
+
+            <button
+                id="absolutelyBtn"
+                class="glass-btn">
+
+                Absolutely ❤️
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================================
+                    CHAPTER VI
+                    CELEBRATION
+=========================================================== -->
+
+<section
+    id="celebration"
+    class="chapter hidden">
+
+    <!-- DEV:
+         Hidden until one
+         of the buttons above is pressed.
+    -->
+
+    <div class="celebration-bg">
+
+        <!-- JS injects hearts/confetti -->
+
+    </div>
+
+    <div class="celebration-content">
+
+        <span class="chapter-number">
+
+            Chapter VI
+
+        </span>
+
+        <h2>
+
+            You Said Yes.
+
+        </h2>
+
+        <p>
+
+            That's all I wanted.
+
+        </p>
+
+        <p>
+
+            Thank you...
+
+            for making today
+
+            one I'll never forget.
+
+        </p>
+
+        <button
+            id="continueHome"
+            class="glass-btn">
+
+            Our Place →
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ==========================================================
+                    CHAPTER VII
+                    OUR PLACE
+=========================================================== -->
+
+<section
+    id="home"
+    class="chapter">
+
+    <!-- DEV
+         Background image:
+
+         images/background/image3.jpg
+
+         CSS will handle overlay.
+    -->
+
+    <span class="chapter-number reveal">
+
+        Chapter VII
+
+    </span>
+
+    <h2 class="section-title reveal">
+
+        Our Place
+
+    </h2>
+
+    <p class="section-intro reveal">
+
+        This is where our little world begins.
+
+    </p>
+
+    <!-- ==========================================
+                    QUICK ACCESS
+    =========================================== -->
+
+    <div class="home-grid">
+
+        <!-- Gallery -->
+
+        <a
+            href="gallery.html"
+            class="home-card reveal">
+
+            <div class="card-icon">
+
+                🖼️
+
+            </div>
+
+            <h3>
+
+                Gallery
+
+            </h3>
+
+            <p>
+
+                Our favourite moments.
+
+            </p>
+
+        </a>
+
+        <!-- Playlist -->
+
+        <a
+            href="https://open.spotify.com/"
+            target="_blank"
+            class="home-card reveal">
+
+            <div class="card-icon">
+
+                🎵
+
+            </div>
+
+            <h3>
+
+                Playlist
+
+            </h3>
+
+            <p>
+
+                Songs that remind me of you.
+
+            </p>
+
+        </a>
+
+        <!-- Letter -->
+
+        <a
+            href="images/letter.jpg"
+            target="_blank"
+            class="home-card reveal">
+
+            <div class="card-icon">
+
+                💌
+
+            </div>
+
+            <h3>
+
+                Letter
+
+            </h3>
+
+            <p>
+
+                Read it whenever you miss me.
+
+            </p>
+
+        </a>
+
+        <!-- Bucket List -->
+
+        <a
+            href="images/bucketlist.jpg"
+            target="_blank"
+            class="home-card reveal">
+
+            <div class="card-icon">
+
+                🌍
+
+            </div>
+
+            <h3>
+
+                Bucket List
+
+            </h3>
+
+            <p>
+
+                Everything we'll do together.
+
+            </p>
+
+        </a>
+
+        <!-- Memories -->
+
+        <a
+            href="gallery.html"
+            class="home-card reveal">
+
+            <div class="card-icon">
+
+                ❤️
+
+            </div>
+
+            <h3>
+
+                Memories
+
+            </h3>
+
+            <p>
+
+                Every photo tells a story.
+
+            </p>
+
+        </a>
+
+    </div>
+
+    <!-- ==========================================
+                RELATIONSHIP COUNTER
+         DEV:
+         JS calculates automatically.
+    =========================================== -->
+
+    <div class="relationship-counter reveal">
+
+        <p>
+
+            Together for
+
+        </p>
+
+        <h3 id="loveCounter">
+
+            0 Days
+
+        </h3>
+
+    </div>
+
+</section>
+
+<!-- ==========================================================
+                    CHAPTER VIII
+                    THE FUTURE
+=========================================================== -->
+
+<section
+    id="future"
+    class="chapter">
+
+    <span class="chapter-number reveal">
+
+        Chapter VIII
+
+    </span>
+
+    <h2 class="section-title reveal">
+
+        Tomorrow
+
+    </h2>
+
+    <p class="section-intro reveal">
+
+        Today isn't the ending.
+
+        It's only where our story begins.
+
+    </p>
+
+    <!-- ==================================================
+                    FUTURE LIST
+         DEV:
+         Replace these with your own dreams.
+    =================================================== -->
+
+    <div class="future-list">
+
+        <div class="future-item reveal">
+
+            <span>
+
+                ✈️
+
+            </span>
+
+            <p>
+
+                Watch our first sunset together somewhere new.
+
+            </p>
+
+        </div>
+
+        <div class="future-item reveal">
+
+            <span>
+
+                ☕
+
+            </span>
+
+            <p>
+
+                More random coffee dates.
+
+            </p>
+
+        </div>
+
+        <div class="future-item reveal">
+
+            <span>
+
+                🎬
+
+            </span>
+
+            <p>
+
+                Movie nights that somehow become talking nights.
+
+            </p>
+
+        </div>
+
+        <div class="future-item reveal">
+
+            <span>
+
+                📸
+
+            </span>
+
+            <p>
+
+                Fill our gallery with memories we haven't lived yet.
+
+            </p>
+
+        </div>
+
+        <div class="future-item reveal">
+
+            <span>
+
+                ❤️
+
+            </span>
+
+            <p>
+
+                Keep choosing each other.
+
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- ==================================================
+                    FINAL MESSAGE
+    =================================================== -->
+
+    <div class="final-message reveal">
+
+        <h3>
+
+            Thank You
+
+        </h3>
+
+        <p>
+
+            For taking the time to go through this.
+
+        </p>
+
+        <p>
+
+            I hope this made you smile,
+
+            even if just a little.
+
+        </p>
+
+        <p>
+
+            I can't wait to make more memories with you.
+
+        </p>
+
+        <h2 class="signature">
+
+            ❤️ Ryann
+
+        </h2>
+
+    </div>
+
+</section>
+
+</main>
+
+<!-- ==========================================================
+                        JAVASCRIPT
+     Load order matters.
+=========================================================== -->
+
+<script src="js/main.js"></script>
+
+<script src="js/stars.js"></script>
+
+<script src="js/hero.js"></script>
+
+<script src="js/journey.js"></script>
+
+<script src="js/letter.js"></script>
+
+<script src="js/constellation.js"></script>
+
+<script src="js/proposal.js"></script>
+
+<script src="js/celebration.js"></script>
+
+<script src="js/home.js"></script>
+
+<script src="js/future.js"></script>
+
+</body>
+
+</html>

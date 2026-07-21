@@ -1,0 +1,210 @@
+/* ==========================================================================
+                            PROPOSAL.CSS
+                            CHAPTER V
+========================================================================== */
+
+#question{
+
+    position:relative;
+
+    background:
+    radial-gradient(circle at center,
+    rgba(90,30,43,.12),
+    transparent 55%),
+
+    linear-gradient(
+    to bottom,
+    #030303,
+    #090909);
+
+    overflow:hidden;
+
+}
+
+/* ==========================================================
+                    WRAPPER
+========================================================== */
+
+.question-wrapper{
+
+    width:min(92%,760px);
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+/* ==========================================================
+                    LINES
+========================================================== */
+
+.question-line{
+
+    color:var(--gray);
+
+    font-size:1.05rem;
+
+    margin-bottom:1.2rem;
+
+    opacity:.85;
+
+}
+
+/* ==========================================================
+                    HEART
+========================================================== */
+
+.heart{
+
+    font-size:3rem;
+
+    color:var(--burgundy);
+
+    margin:2rem 0;
+
+    animation:heartbeat 1.8s infinite;
+
+}
+
+@keyframes heartbeat{
+
+    0%,100%{
+
+        transform:scale(1);
+
+    }
+
+    30%{
+
+        transform:scale(1.18);
+
+    }
+
+    60%{
+
+        transform:scale(.95);
+
+    }
+
+}
+
+/* ==========================================================
+                    QUESTION
+========================================================== */
+
+.main-question{
+
+    font-size:
+
+    clamp(2.8rem,9vw,5.5rem);
+
+    line-height:1;
+
+    margin-bottom:1rem;
+
+}
+
+.question-sub{
+
+    color:var(--gold);
+
+    letter-spacing:.25rem;
+
+    text-transform:uppercase;
+
+    margin-bottom:3rem;
+
+}
+
+/* ==========================================================
+                    BUTTONS
+========================================================== */
+
+.question-buttons{
+
+    display:flex;
+
+    gap:1.5rem;
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+}
+
+.question-buttons .glass-btn{
+
+    width:185px;
+
+    height:60px;
+
+    border-radius:30px;
+
+    font-size:1rem;
+
+    transition:
+
+    .35s;
+
+}
+
+.question-buttons .glass-btn:hover{
+
+    transform:
+
+    translateY(-5px);
+
+}
+
+/* ==========================================================
+                    FADE
+========================================================== */
+
+.fade-to-light{
+
+    animation:
+
+    fadeLight 2.5s forwards;
+
+}
+
+@keyframes fadeLight{
+
+    from{
+
+        filter:brightness(1);
+
+    }
+
+    to{
+
+        filter:brightness(1.15);
+
+    }
+
+}
+
+/* ==========================================================
+                    MOBILE
+========================================================== */
+
+@media(max-width:768px){
+
+.question-buttons{
+
+    flex-direction:column;
+
+    width:100%;
+
+}
+
+.question-buttons .glass-btn{
+
+    width:100%;
+
+}
+
+}

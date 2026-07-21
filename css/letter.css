@@ -1,0 +1,233 @@
+/* ==========================================================================
+                            LETTER.CSS
+                            CHAPTER III
+========================================================================== */
+
+#letter{
+
+    position:relative;
+
+    background:
+
+    linear-gradient(
+    180deg,
+    #050505 0%,
+    #1b0f13 45%,
+    #050505 100%);
+
+}
+
+/* ==========================================================
+                    WRAPPER
+========================================================== */
+
+.letter-wrapper{
+
+    width:min(1100px,92vw);
+
+    display:grid;
+
+    grid-template-columns:
+
+    380px
+    1fr;
+
+    gap:4rem;
+
+    align-items:center;
+
+}
+
+/* ==========================================================
+                    PHOTO
+========================================================== */
+
+.letter-image{
+
+    position:relative;
+
+}
+
+.letter-image img{
+
+    width:100%;
+
+    aspect-ratio:4/5;
+
+    object-fit:cover;
+
+    border-radius:22px;
+
+    box-shadow:
+
+    0 25px 70px rgba(0,0,0,.45);
+
+}
+
+/* elegant gold frame */
+
+.letter-image::after{
+
+    content:"";
+
+    position:absolute;
+
+    inset:-12px;
+
+    border:1px solid rgba(212,175,55,.35);
+
+    border-radius:28px;
+
+    pointer-events:none;
+
+}
+
+/* ==========================================================
+                    PAPER
+========================================================== */
+
+.letter-paper{
+
+    position:relative;
+
+    background:
+
+    rgba(255,255,255,.04);
+
+    backdrop-filter:blur(18px);
+
+    -webkit-backdrop-filter:blur(18px);
+
+    border:
+
+    1px solid rgba(255,255,255,.08);
+
+    border-radius:28px;
+
+    padding:3rem;
+
+    text-align:left;
+
+    box-shadow:
+
+    0 20px 60px rgba(0,0,0,.35);
+
+}
+
+/* ==========================================================
+                    OPENING
+========================================================== */
+
+.letter-opening{
+
+    display:block;
+
+    font-family:
+
+    "Great Vibes",
+    cursive;
+
+    font-size:2.8rem;
+
+    color:var(--gold);
+
+    margin-bottom:2rem;
+
+}
+
+/* ==========================================================
+                    PARAGRAPHS
+========================================================== */
+
+.letter-paper p{
+
+    color:var(--gray);
+
+    line-height:2;
+
+    margin-bottom:1.5rem;
+
+    font-size:1rem;
+
+}
+
+/* ==========================================================
+                    SIGNATURE
+========================================================== */
+
+.letter-sign{
+
+    display:block;
+
+    margin-top:3rem;
+
+    font-family:
+
+    "Great Vibes",
+    cursive;
+
+    font-size:2.5rem;
+
+    color:var(--gold);
+
+}
+
+/* ==========================================================
+                    DECORATION
+========================================================== */
+
+.letter-paper::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:30px;
+
+    right:30px;
+
+    width:90px;
+
+    height:90px;
+
+    border-radius:50%;
+
+    background:
+
+    radial-gradient(
+
+    rgba(212,175,55,.18),
+
+    transparent);
+
+    filter:blur(15px);
+
+}
+
+/* ==========================================================
+                    MOBILE
+========================================================== */
+
+@media(max-width:850px){
+
+.letter-wrapper{
+
+    grid-template-columns:1fr;
+
+    gap:2.5rem;
+
+}
+
+.letter-paper{
+
+    padding:2rem;
+
+}
+
+.letter-opening{
+
+    text-align:center;
+
+}
+
+}

@@ -1,0 +1,259 @@
+/* ==========================================================================
+                        CONSTELLATION.CSS
+                        CHAPTER IV
+========================================================================== */
+
+#why{
+
+    position:relative;
+
+    overflow:hidden;
+
+    background:
+
+    radial-gradient(circle at center,
+    rgba(90,30,43,.12),
+    transparent 60%),
+
+    linear-gradient(
+    to bottom,
+    #040404,
+    #090909);
+
+}
+
+/* ==========================================================
+                    CONSTELLATION
+========================================================== */
+
+.constellation{
+
+    position:relative;
+
+    width:min(900px,95vw);
+
+    height:70vh;
+
+    min-height:520px;
+
+    margin:auto;
+
+}
+
+/* ==========================================================
+                    SVG LINES
+========================================================== */
+
+.constellation svg{
+
+    position:absolute;
+
+    inset:0;
+
+    width:100%;
+
+    height:100%;
+
+    pointer-events:none;
+
+}
+
+.constellation line{
+
+    stroke:rgba(212,175,55,.25);
+
+    stroke-width:1.2;
+
+    stroke-dasharray:8;
+
+    animation:
+
+    lineGlow 5s linear infinite;
+
+}
+
+@keyframes lineGlow{
+
+    50%{
+
+        stroke:rgba(212,175,55,.55);
+
+    }
+
+}
+
+/* ==========================================================
+                    STARS
+========================================================== */
+
+.reason-star{
+
+    position:absolute;
+
+    width:18px;
+
+    height:18px;
+
+    border-radius:50%;
+
+    border:none;
+
+    cursor:pointer;
+
+    background:var(--gold);
+
+    box-shadow:
+
+    0 0 10px rgba(212,175,55,.45),
+
+    0 0 25px rgba(212,175,55,.2);
+
+    transition:
+
+    transform .35s ease,
+
+    box-shadow .35s ease;
+
+}
+
+.reason-star:hover{
+
+    transform:scale(1.8);
+
+    box-shadow:
+
+    0 0 30px rgba(212,175,55,.8);
+
+}
+
+/* twinkle */
+
+.reason-star::after{
+
+    content:"";
+
+    position:absolute;
+
+    inset:-10px;
+
+    border-radius:50%;
+
+    background:
+
+    radial-gradient(
+
+    rgba(255,255,255,.55),
+
+    transparent);
+
+    animation:
+
+    twinkle 2.8s infinite;
+
+}
+
+@keyframes twinkle{
+
+    0%,100%{
+
+        opacity:.2;
+
+        transform:scale(.9);
+
+    }
+
+    50%{
+
+        opacity:1;
+
+        transform:scale(1.4);
+
+    }
+
+}
+
+/* ==========================================================
+                    POPUP
+========================================================== */
+
+.reason-popup{
+
+    position:absolute;
+
+    left:50%;
+
+    bottom:0;
+
+    transform:translateX(-50%);
+
+    width:min(340px,90vw);
+
+    padding:1.3rem;
+
+    border-radius:22px;
+
+    background:
+
+    rgba(255,255,255,.05);
+
+    backdrop-filter:blur(18px);
+
+    border:
+
+    1px solid rgba(255,255,255,.08);
+
+    color:var(--ivory);
+
+    text-align:center;
+
+    opacity:0;
+
+    transition:.45s;
+
+}
+
+.reason-popup.show{
+
+    opacity:1;
+
+}
+
+/* ==========================================================
+                HINT
+========================================================== */
+
+.constellation-hint{
+
+    margin-top:2rem;
+
+    color:var(--gray-dark);
+
+    letter-spacing:.18rem;
+
+    font-size:.8rem;
+
+    text-transform:uppercase;
+
+}
+
+/* ==========================================================
+                MOBILE
+========================================================== */
+
+@media(max-width:768px){
+
+.constellation{
+
+    min-height:420px;
+
+}
+
+.reason-star{
+
+    width:15px;
+
+    height:15px;
+
+}
+
+}

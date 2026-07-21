@@ -1,0 +1,533 @@
+/* ==========================================================================
+                                GLOBAL.CSS
+                    HER — GLOBAL STYLES & DESIGN SYSTEM
+   ========================================================================== */
+
+/* ==========================================================================
+                                ROOT VARIABLES
+   ========================================================================== */
+
+:root{
+
+    /* ---------- COLORS ---------- */
+
+    --black:#050505;
+    --charcoal:#0d0d0d;
+    --wine:#2d1118;
+    --burgundy:#5A1E2B;
+    --maroon:#6A1F2D;
+
+    --gold:#D4AF37;
+    --gold-soft:rgba(212,175,55,.35);
+
+    --ivory:#F7F4EE;
+
+    --gray:#c2c2c2;
+    --gray-dark:#8e8e8e;
+
+    /* ---------- GLASS ---------- */
+
+    --glass-bg:rgba(255,255,255,.06);
+
+    --glass-border:
+    rgba(255,255,255,.10);
+
+    --glass-shadow:
+    0 15px 40px rgba(0,0,0,.35);
+
+    /* ---------- SPACING ---------- */
+
+    --xs:.5rem;
+    --sm:1rem;
+    --md:2rem;
+    --lg:4rem;
+    --xl:6rem;
+    --xxl:8rem;
+
+    /* ---------- RADIUS ---------- */
+
+    --radius:26px;
+
+    /* ---------- TRANSITIONS ---------- */
+
+    --speed:.35s;
+    --slow:.8s;
+
+}
+
+/* ==========================================================================
+                                    RESET
+   ========================================================================== */
+
+*{
+
+    margin:0;
+    padding:0;
+
+    box-sizing:border-box;
+
+}
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+body{
+
+    background:var(--black);
+
+    color:var(--ivory);
+
+    font-family:"Inter",sans-serif;
+
+    overflow-x:hidden;
+
+    -webkit-font-smoothing:antialiased;
+
+}
+
+/* ==========================================================================
+                                TYPOGRAPHY
+   ========================================================================== */
+
+h1,
+h2,
+h3{
+
+    font-family:"Cormorant Garamond",serif;
+
+    font-weight:600;
+
+}
+
+p{
+
+    line-height:1.9;
+
+}
+
+a{
+
+    color:inherit;
+
+    text-decoration:none;
+
+}
+
+button{
+
+    font-family:inherit;
+
+    border:none;
+
+    cursor:pointer;
+
+}
+
+/* ==========================================================================
+                                IMAGES
+   ========================================================================== */
+
+img{
+
+    display:block;
+
+    width:100%;
+
+    height:auto;
+
+}
+
+/* ==========================================================================
+                                STAR CANVAS
+   ========================================================================== */
+
+#starfield{
+
+    position:fixed;
+
+    inset:0;
+
+    width:100%;
+
+    height:100%;
+
+    z-index:-2;
+
+}
+
+/* ==========================================================================
+                                MAIN
+   ========================================================================== */
+
+main{
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+/* ==========================================================================
+                                CHAPTER
+   ========================================================================== */
+
+.chapter{
+
+    min-height:100svh;
+
+    padding:7rem 1.5rem;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    position:relative;
+
+}
+
+.chapter-number{
+
+    font-size:.72rem;
+
+    text-transform:uppercase;
+
+    letter-spacing:.35rem;
+
+    color:var(--gold);
+
+    opacity:.8;
+
+    margin-bottom:2rem;
+
+}
+
+.section-title{
+
+    font-size:clamp(2.6rem,7vw,4.5rem);
+
+    margin-bottom:1rem;
+
+}
+
+.section-intro{
+
+    width:min(90%,560px);
+
+    color:var(--gray);
+
+    margin-bottom:4rem;
+
+}
+
+/* ==========================================================================
+                            REVEAL ANIMATION
+   ========================================================================== */
+
+.reveal{
+
+    opacity:0;
+
+    transform:translateY(40px);
+
+    transition:
+
+    opacity .8s ease,
+
+    transform .8s ease;
+
+}
+
+.reveal.show{
+
+    opacity:1;
+
+    transform:none;
+
+}
+
+/* ==========================================================================
+                            GLASS BUTTON
+   ========================================================================== */
+
+.glass-btn{
+
+    width:180px;
+
+    height:58px;
+
+    border-radius:26px;
+
+    background:var(--glass-bg);
+
+    backdrop-filter:blur(18px);
+
+    -webkit-backdrop-filter:blur(18px);
+
+    border:1px solid var(--glass-border);
+
+    color:var(--ivory);
+
+    box-shadow:var(--glass-shadow);
+
+    transition:all var(--speed);
+
+}
+
+.glass-btn:hover{
+
+    transform:translateY(-3px);
+
+    background:
+
+    rgba(90,30,43,.25);
+
+}
+
+.glass-btn:active{
+
+    transform:scale(.97);
+
+}
+
+.glass-btn.ghost{
+
+    background:transparent;
+
+}
+
+/* ==========================================================================
+                            MUSIC PROMPT
+   ========================================================================== */
+
+.music-prompt{
+
+    position:fixed;
+
+    inset:0;
+
+    display:none;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:
+
+    rgba(0,0,0,.75);
+
+    z-index:100;
+
+}
+
+.music-prompt.active{
+
+    display:flex;
+
+}
+
+.music-card{
+
+    width:min(90%,420px);
+
+    padding:2rem;
+
+    border-radius:30px;
+
+    background:
+
+    rgba(20,20,20,.85);
+
+    backdrop-filter:blur(20px);
+
+    text-align:center;
+
+}
+
+.music-buttons{
+
+    display:flex;
+
+    gap:1rem;
+
+    justify-content:center;
+
+    margin-top:2rem;
+
+}
+
+/* ==========================================================================
+                            SECRET MOON
+   ========================================================================== */
+
+.moon-button{
+
+    position:fixed;
+
+    top:20px;
+
+    left:20px;
+
+    width:40px;
+
+    height:40px;
+
+    border-radius:50%;
+
+    background:none;
+
+    color:var(--gray-dark);
+
+    z-index:30;
+
+}
+
+.moon-message{
+
+    position:fixed;
+
+    top:70px;
+
+    left:20px;
+
+    padding:1rem;
+
+    border-radius:20px;
+
+    background:rgba(20,20,20,.92);
+
+    display:none;
+
+    max-width:240px;
+
+    font-size:.9rem;
+
+}
+
+.moon-message.show{
+
+    display:block;
+
+}
+
+/* ==========================================================================
+                        CHAPTER NAVIGATION
+   ========================================================================== */
+
+.chapter-nav{
+
+    position:fixed;
+
+    right:20px;
+
+    top:50%;
+
+    transform:translateY(-50%);
+
+    z-index:20;
+
+}
+
+.chapter-nav ul{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+
+    list-style:none;
+
+}
+
+.chapter-nav a{
+
+    width:8px;
+
+    height:8px;
+
+    border-radius:50%;
+
+    display:block;
+
+    background:#666;
+
+    transition:.3s;
+
+}
+
+.chapter-nav a.active{
+
+    background:var(--gold);
+
+    transform:scale(1.5);
+
+}
+
+/* ==========================================================================
+                            SCROLLBAR
+   ========================================================================== */
+
+::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#080808;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:var(--burgundy);
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:var(--gold);
+
+}
+
+/* ==========================================================================
+                            MOBILE
+   ========================================================================== */
+
+@media(max-width:768px){
+
+.chapter-nav{
+
+    display:none;
+
+}
+
+.music-buttons{
+
+    flex-direction:column;
+
+}
+
+.glass-btn{
+
+    width:100%;
+
+}
+
+.section-title{
+
+    font-size:3rem;
+
+}
+
+}
