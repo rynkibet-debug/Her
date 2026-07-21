@@ -17,16 +17,18 @@
 
 .letter-wrapper{
 
-    width:min(1100px,92vw);
+    width:min(1100px,94vw);
+
+    margin-inline:auto;
 
     display:grid;
 
     grid-template-columns:
 
-    380px
-    1fr;
+    minmax(280px,380px)
+    minmax(0,1fr);
 
-    gap:4rem;
+    gap:clamp(2rem,5vw,4rem);
 
     align-items:center;
 
@@ -38,11 +40,14 @@
 
 .letter-image{
 
-    position:relative;
+    width:100%;
 
-}
+}                  
 
 .letter-image img{
+     overflow:hidden;
+
+    width:100%;
 
     width:100%;
 
@@ -137,7 +142,7 @@
 
     color:var(--gray);
 
-    line-height:2;
+    line-height:1.9;
 
     margin-bottom:1.5rem;
 
@@ -208,13 +213,21 @@
 
     grid-template-columns:1fr;
 
-    gap:2.5rem;
+    gap:2rem;
+
+}
+
+.letter-image{
+
+    max-width:340px;
+
+    margin-inline:auto;
 
 }
 
 .letter-paper{
 
-    padding:2rem;
+    padding:clamp(1.5rem,5vw,2rem);
 
 }
 

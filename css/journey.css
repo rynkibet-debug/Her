@@ -17,7 +17,9 @@
 
 .timeline{
 
-    width:min(100%,720px);
+    width:min(720px,94vw);
+
+    margin-inline:auto;
 
     position:relative;
 
@@ -70,21 +72,26 @@
 
 .memory{
 
-    width:100%;
-
     display:flex;
 
-    justify-content:flex-start;
+    align-items:center;
+
+    width:100%;
 
     position:relative;
 
 }
 
 /* Alternate left/right */
+.memory:nth-child(odd) .polaroid{
 
-.memory:nth-child(even){
+    margin-right:auto;
 
-    justify-content:flex-end;
+}
+
+.memory:nth-child(even) .polaroid{
+
+    margin-left:auto;
 
 }
 
@@ -93,6 +100,9 @@
 ========================================================== */
 
 .polaroid{
+     overflow:hidden;
+
+    flex-shrink:0;
 
     width:min(310px,88vw);
 
@@ -252,31 +262,41 @@
 
 .timeline{
 
-    gap:4rem;
+    gap:3rem;
 
 }
 
 .timeline::before{
 
-    left:28px;
+    left:24px;
 
 }
 
 .memory{
 
-    justify-content:flex-end !important;
+    display:block;
 
 }
 
 .memory::before{
 
-    left:28px;
+    left:24px;
+
+    top:105px;
 
 }
 
 .polaroid{
 
+    width:calc(100% - 55px);
+
     margin-left:55px;
+
+}
+
+.memory-text{
+
+    margin-top:1rem;
 
 }
 

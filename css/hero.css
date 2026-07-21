@@ -13,16 +13,17 @@
 
     overflow:hidden;
 
-     background:
+    isolation:isolate;
 
-linear-gradient(
+    background:
 
-rgba(5,5,5,.25),
+    linear-gradient(
 
-rgba(5,5,5,.35)
+    rgba(5,5,5,.25),
 
-);
+    rgba(5,5,5,.35)
 
+    );
 
 }
 
@@ -32,15 +33,21 @@ rgba(5,5,5,.35)
 
 .hero-content{
 
-    width:min(90%,620px);
+    width:min(620px,92vw);
+
+    margin-inline:auto;
 
     display:flex;
 
     flex-direction:column;
 
+    justify-content:center;
+
     align-items:center;
 
-    justify-content:center;
+    text-align:center;
+
+    position:relative;
 
     z-index:2;
 
@@ -162,9 +169,9 @@ rgba(5,5,5,.35)
 
     position:absolute;
 
-    width:650px;
+    width:min(650px,130vw);
 
-    height:650px;
+    aspect-ratio:1;
 
     top:-260px;
 
@@ -204,7 +211,7 @@ rgba(5,5,5,.35)
 
     bottom:0;
 
-    height:180px;
+    height:clamp(100px,18vh,180px);
 
     background:
 
@@ -224,7 +231,7 @@ rgba(5,5,5,.35)
 
 .hero-title{
 
-    font-size:4.4rem;
+    font-size:clamp(3.4rem,14vw,4.4rem);
 
 }
 

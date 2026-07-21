@@ -9,6 +9,8 @@
 
     overflow:hidden;
 
+    isolation: isolate;
+
     background:
 
     linear-gradient(
@@ -51,9 +53,7 @@
 
     transparent 65%);
 
-    backdrop-filter:
-
-    blur(2px);
+    pointer-events:none;
 
 }
 
@@ -75,7 +75,9 @@
 
 .home-grid{
 
-    width:min(1000px,92vw);
+    width:min(1000px,94vw);
+
+    margin-inline:auto;
 
     display:grid;
 
@@ -94,6 +96,9 @@
 ========================================================== */
 
 .home-card{
+    cursor:pointer;
+
+    will-change: transform;
 
     position:relative;
 
@@ -195,7 +200,7 @@
 
     transparent);
 
-    transition:1s;
+    transition:left .9s ease;
 
 }
 
@@ -211,9 +216,9 @@
 
 .card-icon{
 
-    width:68px;
+    width:72px;
 
-    height:68px;
+    height:72px;
 
     display:flex;
 
@@ -221,9 +226,11 @@
 
     justify-content:center;
 
-    border-radius:22px;
+    border-radius:26px;
 
     margin-bottom:1rem;
+
+    flex-shrink: 0;
 
     background:
 
@@ -264,6 +271,7 @@
 ========================================================== */
 
 .relationship-counter{
+    margin-inline:auto;
 
     margin-top:4rem;
 
@@ -321,11 +329,15 @@
 
     grid-template-columns:1fr;
 
+    gap:1.2rem;
+
 }
 
 .home-card{
 
-    min-height:150px;
+    min-height:140px;
+
+    padding:1.6rem;
 
 }
 
