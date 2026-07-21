@@ -14,25 +14,25 @@ document.addEventListener("DOMContentLoaded",()=>{
 
 const reasons=[
 
-"Your smile makes everything better.",
+"Your smile gets me every time.",
 
-"You make ordinary days feel special.",
+"You got The Vibe.",
 
 "I can be completely myself around you.",
 
-"You make me laugh without trying.",
+"You Got a big forehead",
 
 "You've become my favourite notification.",
 
-"You bring me peace.",
+"You make me wanna become a better version of me.",
 
-"I admire the person you are.",
+"I admire your attitude.",
 
-"You make my future look exciting.",
+"That PUM PUM bring liiiiiife.",
 
-"You inspire me.",
+"I simply love being around you.",
 
-"I simply love being around you."
+"Hio forehead maaaaaan."
 
 ];
 

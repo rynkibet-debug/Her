@@ -13,16 +13,16 @@
 
     overflow:hidden;
 
-    background:
+     background:
 
-    radial-gradient(circle at top,
-    rgba(90,30,43,.22),
-    transparent 45%),
+linear-gradient(
 
-    linear-gradient(
-    to bottom,
-    #050505,
-    #090909);
+rgba(5,5,5,.25),
+
+rgba(5,5,5,.35)
+
+);
+
 
 }
 

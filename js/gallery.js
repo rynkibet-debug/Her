@@ -1,91 +1,70 @@
-/* ==========================================================================
-                            GALLERY.JS
-========================================================================== */
 
-/*
-    ==========================================================
-                        DEV NOTES
-    ==========================================================
-
-    1. Add/remove images below.
-
-    2. Add matching captions.
-
-    Example:
-
-    images/gallery/1.jpg
-
-    captions[0]
-
-*/
 
 const gallery = [
 
 {
-    image:"images/gallery/1.jpg",
-    caption:"Our first memory together."
+    image:"images/gallery/image1.jpg",
+    caption:"Her."
 },
 
 {
-    image:"images/gallery/2.jpg",
-    caption:"Replace this with your own."
+    image:"images/gallery/image2.jpg",
+    caption:"night walks."
 },
 
 {
-    image:"images/gallery/3.jpg",
-    caption:"Replace this with your own."
+    image:"images/gallery/image3.jpg",
+    caption:"She feels a spark (between balls)."
 },
 
 {
-    image:"images/gallery/4.jpg",
-    caption:"Replace this with your own."
+    image:"images/gallery/image4.jpg",
+    caption:"Ryann being Ryann(looks oldie)."
 },
 
 {
-    image:"images/gallery/5.jpg",
-    caption:"Replace this with your own."
+    image:"images/gallery/image5.jpg",
+    caption:"Two pretty butt-erflies."
 },
 
 {
-    image:"images/gallery/6.jpg",
-    caption:"Replace this with your own."
+    image:"images/gallery/image6.jpg",
+    caption:"Photophic final boss."
 },
 
 {
-    image:"images/gallery/7.jpg",
-    caption:"Replace this with your own."
+    image:"images/gallery/image7.jpg",
+    caption:"Only we know what happened a few minutes ago."
 },
 
 {
-    image:"images/gallery/8.jpg",
-    caption:"Replace this with your own."
+    image:"images/gallery/image8.jpg",
+    caption:"Tried Borewhores ama zilikuwa zinaitwa?."
 },
 
 {
-    image:"images/gallery/9.jpg",
-    caption:"Replace this with your own."
+    image:"images/gallery/image9.jpg",
+    caption:"Natural Matching tattoo."
 },
 
 {
-    image:"images/gallery/10.jpg",
-    caption:"Replace this with your own."
+    image:"images/gallery/image10.jpg",
+    caption:"Natural matching tattoo."
 },
 
 {
-    image:"images/gallery/11.jpg",
-    caption:"Replace this with your own."
+    image:"images/gallery/image11.jpg",
+    caption:"That big ass forehead."
 },
 
 {
-    image:"images/gallery/12.jpg",
-    caption:"Our story is only beginning ❤️"
+    image:"images/gallery/image12.jpg",
+    caption:"#ALL PUSSY MATTER"
 }
 
 ];
 
-/* ==========================================================
-                    ELEMENTS
-========================================================== */
+/* ========================================================== */
 
 const image = document.getElementById("galleryImage");
 
@@ -99,15 +78,11 @@ const previous = document.getElementById("previous");
 
 const next = document.getElementById("next");
 
-/* ==========================================================
-                    INDEX
-========================================================== */
+/* =========================================================*/
 
 let current = 0;
 
-/* ==========================================================
-                    CREATE DOTS
-========================================================== */
+/* ========================================================= */
 
 gallery.forEach((item,index)=>{
 
@@ -129,9 +104,7 @@ gallery.forEach((item,index)=>{
 
 });
 
-/* ==========================================================
-                    UPDATE
-========================================================== */
+/* ========================================================== */
 
 function updateGallery(){
 
@@ -164,9 +137,7 @@ function updateGallery(){
 
 }
 
-/* ==========================================================
-                    NEXT
-========================================================== */
+/* ========================================================== */
 
 function nextImage(){
 
@@ -182,9 +153,7 @@ function nextImage(){
 
 }
 
-/* ==========================================================
-                    PREVIOUS
-========================================================== */
+/* ========================================================= */
 
 function previousImage(){
 

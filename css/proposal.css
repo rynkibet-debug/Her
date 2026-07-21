@@ -7,15 +7,15 @@
 
     position:relative;
 
-    background:
-    radial-gradient(circle at center,
-    rgba(90,30,43,.12),
-    transparent 55%),
+ background:
+linear-gradient(
 
-    linear-gradient(
-    to bottom,
-    #030303,
-    #090909);
+
+rgba(0, 0, 0, 0.341),
+
+hsla(0, 77%, 8%, 0.98))
+
+;
 
     overflow:hidden;
 
@@ -159,33 +159,6 @@
 
 }
 
-/* ==========================================================
-                    FADE
-========================================================== */
-
-.fade-to-light{
-
-    animation:
-
-    fadeLight 2.5s forwards;
-
-}
-
-@keyframes fadeLight{
-
-    from{
-
-        filter:brightness(1);
-
-    }
-
-    to{
-
-        filter:brightness(1.15);
-
-    }
-
-}
 
 /* ==========================================================
                     MOBILE

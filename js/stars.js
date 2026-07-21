@@ -19,7 +19,8 @@ canvas.height=window.innerHeight;
 
 stars=[];
 
-for(let i=0;i<250;i++){
+for(let i=0;i<250;i++)
+{
 
 stars.push({
 

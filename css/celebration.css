@@ -20,14 +20,14 @@
     background:
 
     radial-gradient(circle at top,
-    rgba(125,45,65,.45),
+    hsla(0, 77%, 8%, 0.98),
     transparent 45%),
 
     linear-gradient(
     to bottom,
-    #33141d,
-    #5a1e2b,
-    #7b3345);
+    oklch(17.69% 0.05432 24.582 / 0.98),
+    #42151f,
+    #280707fa);
 
     transition:
     background 2.5s ease;
@@ -186,19 +186,6 @@
 
 }
 
-/* ==========================================================
-                    BRIGHT TRANSITION
-========================================================== */
-
-body.after-yes{
-
-    transition:
-
-    background 2s ease;
-
-    background:#f3ede5;
-
-}
 
 /* ==========================================================
                     MOBILE

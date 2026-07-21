@@ -136,10 +136,6 @@ function hearts(){
 
         clearInterval(interval);
 
-        document.body.classList.add(
-
-        "after-yes");
-
     },7000);
 
 }

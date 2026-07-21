@@ -7,8 +7,8 @@
     background:
     linear-gradient(
     to bottom,
-    #f3ede5,
-    #efe5da);
+    #250606fa,
+    #868686);
 
     color:#1a1a1a;
 
@@ -42,7 +42,7 @@
 
     border-radius:24px;
 
-    background:white;
+    background:rgba(119, 79, 79, 0.34);
 
     box-shadow:
 
@@ -58,6 +58,6 @@
 
     font-size:2rem;
 
-    color:#5A1E2B;
+    color:#9d2e46;
 
 }

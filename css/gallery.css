@@ -216,7 +216,7 @@ body{
 
     height:100%;
 
-    object-fit:cover;
+    object-fit: contain;
 
     border-radius:28px;
 

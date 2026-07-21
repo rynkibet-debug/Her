@@ -30,8 +30,6 @@ function proposal(){
 
     function accepted(){
 
-        document.body.classList.add("fade-to-light");
-
         celebration.classList.remove("hidden");
 
         launchCelebration();
@@ -40,7 +38,7 @@ function proposal(){
 
             celebration.scrollIntoView({
 
-                behavior:"smooth"
+              behavior:"smooth"
 
             });
 

@@ -122,11 +122,11 @@ function parallaxJourney(){
 
         photos.forEach((photo,index)=>{
 
-            const speed=(index%2===0)?0.02:0.035;
+            const speed=(index%2===0)?0.05:0.035;
 
             photo.style.transform=
 
-            `translateY(${y*speed}px)`;
+            `translateY(${x*speed}px)`;
 
         });
 

@@ -9,16 +9,7 @@
 
     overflow:hidden;
 
-    background:
-
-    radial-gradient(circle at center,
-    rgba(90,30,43,.12),
-    transparent 60%),
-
-    linear-gradient(
-    to bottom,
-    #040404,
-    #090909);
+    background:transparent;
 
 }
 
@@ -178,11 +169,11 @@
 
 .reason-popup{
 
-    position:absolute;
+    position: absolute;
 
     left:50%;
 
-    bottom:0;
+    top: 400px;;
 
     transform:translateX(-50%);
 
