@@ -23,7 +23,7 @@
 
     width:min(900px,95vw);
 
-    height:70vh;
+    height:78vh;
 
     min-height:520px;
 
@@ -168,12 +168,13 @@
 ========================================================== */
 
 .reason-popup{
+    pointer-events:none;
 
     position: absolute;
 
     left:50%;
 
-    top: 400px;;
+    top: 18rem;
 
     transform:translateX(-50%);
 

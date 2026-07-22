@@ -41,7 +41,7 @@ function relationshipCounter(){
 
     const startDate=
 
-    new Date("2026-07-20");
+    new Date("2026-07-22");
 
     function update(){
 
